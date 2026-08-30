@@ -16,10 +16,7 @@ const sorted = newsletters.sort((a, b) => b.data.date.valueOf() - a.data.date.va
 
   <div class="max-w-4xl mx-auto px-4 py-16">
 
-    <div class="bg-sage-50 border border-sage-200 rounded-2xl p-5 mb-10 flex items-start gap-3">
-      <svg class="w-5 h-5 text-sage-600 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-      <p class="text-sm text-sage-800">Recent newsletters are available in the <a href="/members/" class="underline hover:text-sage-600">Members Area</a>. Older archived issues are available to all below.</p>
-    </div>
+    <!-- Members-area editorial link temporarily disabled. -->
 
     {sorted.length === 0 ? (
       <div class="bg-cream-100 rounded-2xl border border-cream-200 p-8 text-center text-gray-500">
